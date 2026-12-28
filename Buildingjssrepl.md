@@ -28,7 +28,7 @@ Add to your .bashrc, and restart your computer:
 
 - Get the jssrepl sources:
 
-git clone https://github.com/LaranIkal/jssrepl.git
+git clone https://github.com/CarlosKassab/jssrepl.git
 
 ## 2. Create your build
 
